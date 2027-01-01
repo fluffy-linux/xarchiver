@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #
 # xarchiver.tap - Wrapper script to create and extract archive files
 #                 in Thunar, via the thunar-archive-plugin, using the
